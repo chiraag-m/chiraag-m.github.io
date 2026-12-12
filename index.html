@@ -1,94 +1,521 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chiraag | Developer Portfolio</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: white;
+            line-height: 1.7;
+        }
+
+        /* Navigation Bar */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 20px 8%;
+            background-color: #1e293b;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Home Section */
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: radial-gradient(
+                ellipse at top,
+                #1e3a5f,
+                #0f172a 70%
+            );
+        }
+
+        /* Profile Photo */
+
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border: 3px solid #38bdf8;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            color: #38bdf8;
+        }
+
+        .hero h2 {
+            font-size: 23px;
+            color: #e2e8f0;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: 15px auto;
+            color: #cbd5e1;
+        }
+
+        /* Buttons */
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 10px 5px;
+            background-color: #38bdf8;
+            color: #0f172a;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: white;
+            transform: scale(1.05);
+        }
+
+        /* Sections */
+
+        section:not(.hero) {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 30px;
+            color: #38bdf8;
+            margin-bottom: 25px;
+        }
+
+        /* Cards */
+
+        .card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            padding: 25px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px #38bdf840;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        /* Grid Layout */
+
+        .grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        /* Skills */
+
+        .skill {
+            background-color: #1e293b;
+            text-align: center;
+            padding: 25px;
+            border-radius: 10px;
+            border-bottom: 3px solid #38bdf8;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            background-color: #334155;
+            transform: translateY(-5px);
+        }
+
+        /* Contact */
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 12px;
+        }
+
+        .contact a:not(.btn) {
+            color: #38bdf8;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #1e293b;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+            color: #94a3b8;
+        }
+
+        /* Mobile Responsive Design */
+
+        @media screen and (max-width: 600px) {
+
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero h2 {
+                font-size: 18px;
+            }
+
+            .avatar {
+                width: 120px;
+                height: 120px;
+            }
+
+            .section-title {
+                font-size: 25px;
+            }
+
+        }
+
+    </style>
+
 </head>
 
 <body>
 
-    <h1>Chiraag</h1>
-    <h2>Student | Beginner Developer</h2>
+    <!-- Navigation Bar -->
 
-    <hr>
+    <nav>
 
-    <h2>About Me</h2>
-    <p>Hello! I am Chiraag.
-    I am a college student interested
-    in technology and programming.</p>
+        <div class="logo">Chiraag.</div>
 
-    <hr>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
 
-    <h2>Education</h2>
-    <p>Currently pursuing my degree.</p>
+    </nav>
 
-    <hr>
+    <!-- Home Section -->
 
-    <h2>My Skills</h2>
-    <ul>
-        <li>HTML</li>
-        <li>Programming Basics</li>
-        <li>Problem Solving</li>
-    </ul>
+    <section class="hero" id="home">
 
-    <hr>
+        <img src="profile.jpg"
+             alt="Chiraag's Profile Photo"
+             class="avatar">
 
-    <h2>My Projects</h2>
-    <ol>
-        <li>My Personal Portfolio</li>
-        <li>Smart Dustbin Project</li>
-    </ol>
+        <p>Hello World, I'm</p>
 
-    <hr>
+        <h1>Chiraag</h1>
 
-    <h2>Contact Me</h2>
-    <p>Email: Add your email here</p>
+        <h2>B.Tech Student | Aspiring Software Developer</h2>
 
-</body>
-</html>
-<!DOCTYPE html>
-<html>
-<head>
-    <title>My Portfolio</title>
-</head>
+        <p>
+            Passionate about programming, technology
+            and building innovative solutions.
+            Learning, coding and growing one project
+            at a time.
+        </p>
 
-<body>
+        <a href="#projects" class="btn">
+            View My Projects
+        </a>
 
-    <h1>Chiraag</h1>
-    <h2>Student | Beginner Developer</h2>
+        <a href="#contact" class="btn">
+            Contact Me
+        </a>
 
-    <hr>
+    </section>
 
-    <h2>About Me</h2>
-    <p>Hello! I am Chiraag.
-    I am a college student interested
-    in technology and programming.</p>
+    <!-- About Me -->
 
-    <hr>
+    <section id="about">
 
-    <h2>Education</h2>
-    <p>Currently pursuing my degree.</p>
+        <h2 class="section-title">About Me</h2>
 
-    <hr>
+        <div class="card">
 
-    <h2>Skills</h2>
-    <ul>
-        <li>HTML</li>
-        <li>Programming Basics</li>
-        <li>Problem Solving</li>
-    </ul>
+            <p>
+                Hello! I'm Chiraag, a first-semester
+                B.Tech student at BGS College of
+                Engineering and Technology.
+                I am passionate about programming,
+                software development and exploring
+                emerging technologies.
+            </p>
 
-    <hr>
+            <br>
 
-    <h2>Projects</h2>
-    <ol>
-        <li>Personal Portfolio</li>
-        <li>Smart Dustbin Project</li>
-    </ol>
+            <p>
+                I am currently developing my skills
+                in Python, C++ and web development.
+                I enjoy solving problems, learning
+                new concepts and working on practical
+                projects that help me improve my
+                technical knowledge.
+            </p>
 
-    <hr>
+        </div>
 
-    <h2>Contact</h2>
-    <p>Email: Add your email here</p>
+    </section>
+
+    <!-- Education -->
+
+    <section id="education">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="card">
+
+            <h3>Bachelor of Technology (B.Tech)</h3>
+
+            <p>
+                <strong>College:</strong>
+                BGS College of Engineering and Technology
+            </p>
+
+            <p>
+                <strong>Semester:</strong>
+                First Semester
+            </p>
+
+            <p>
+                <strong>Status:</strong>
+                Currently Pursuing
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Technical Skills -->
+
+    <section id="skills">
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="grid">
+
+            <div class="skill">Python</div>
+
+            <div class="skill">C++</div>
+
+            <div class="skill">HTML</div>
+
+            <div class="skill">CSS - Learning</div>
+
+            <div class="skill">Programming Basics</div>
+
+            <div class="skill">Problem Solving</div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+
+    <section id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                    A responsive personal website
+                    designed to showcase my education,
+                    technical skills, projects and
+                    professional profile.
+                </p>
+
+                <br>
+
+                <p>
+                    <strong>Technologies:</strong>
+                    HTML and CSS
+                </p>
+
+                <a href="https://chiraag-m.github.io/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn">
+                    View Project
+                </a>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Smart Dustbin Project</h3>
+
+                <p>
+                    A smart waste management project
+                    focused on using technology to
+                    improve everyday waste disposal
+                    and promote cleanliness.
+                </p>
+
+                <br>
+
+                <p>
+                    <strong>Category:</strong>
+                    Smart Automation
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Career Objective -->
+
+    <section id="career">
+
+        <h2 class="section-title">Career Objective</h2>
+
+        <div class="card">
+
+            <p>
+                To become a skilled software developer
+                by strengthening my programming and
+                problem-solving abilities, gaining
+                practical experience through innovative
+                projects and continuously learning
+                new technologies.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+
+    <section id="contact" class="contact">
+
+        <h2 class="section-title">Let's Connect</h2>
+
+        <p>
+            Feel free to contact me for collaboration,
+            projects and learning opportunities.
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+
+            <a href="mailto:chiraag.m2008@gmail.com">
+                chiraag.m2008@gmail.com
+            </a>
+
+        </p>
+
+        <p>
+
+            <strong>Portfolio Website:</strong>
+
+            <a href="https://chiraag-m.github.io/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                chiraag-m.github.io
+
+            </a>
+
+        </p>
+
+        <a href="mailto:chiraag.m2008@gmail.com"
+           class="btn">
+
+            Send Email
+
+        </a>
+
+        <a href="https://github.com/chiraag-m"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn">
+
+            GitHub Profile
+
+        </a>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>&copy; 2026 Chiraag | Personal Portfolio</p>
+
+        <p>Designed and Developed by Chiraag</p>
+
+        <p>Learn. Code. Innovate.</p>
+
+    </footer>
 
 </body>
 </html>
